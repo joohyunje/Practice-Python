@@ -680,12 +680,12 @@
 # [3-17] 과일 코드 출력
 ############################################################
 
-s = input()
+# s = input()
 
-# 코드 작성
-f = {"apple" : 10, "mango" : 12, "orange":17}
+# # 코드 작성
+# f = {"apple" : 10, "mango" : 12, "orange":17}
 
-print(f[s])
+# print(f[s])
 
 
 
@@ -693,11 +693,7 @@ print(f[s])
 # [3-18] range 함수
 ############################################################
 
-# import sys
-# 
-# print(range(5))
-# print(sys.getsizeof(range(100)))
-# print(sys.getsizeof(range(100000000)))
+#                       
 
 ############################################################
 # [3-19] range 함수의 속성
@@ -722,7 +718,7 @@ print(f[s])
 ############################################################
 
 # l = [1,2,3,1]
-# 
+
 # print(id(1), id(2), id(3), '', sep = '\n')
 # print(*map(id, (l, l[0], l[1], l[2], l[3])), sep = '\n')
 
@@ -764,13 +760,13 @@ print(f[s])
 ############################################################
 
 # l = [(1,2,3,4),{5,6},[7,8,9]]
-# 
+
 # print(len(l))
 # print(*l)
-# 
+
 # l.insert(1,10)
 # l[2].add(20)
-# 
+
 # print(*l)
 
 ############################################################
@@ -782,11 +778,11 @@ print(f[s])
 # c = a
 # print(*map(id, (a,b,c)), sep = '\n')
 # print(a == b, a == c, a is b, a is c)
-# 
+
 # a[0] = 10
 # print(a[0], b[0], c[0])    
 # print(a == b, a == c, a is b, a is c)
-# 
+
 # d = (1,2,3,4)
 # e = (1,2,3,4)
 # f = d
@@ -799,7 +795,7 @@ print(f[s])
 
 # s1 = (1,2)
 # s2 = (3,4)
-# 
+
 # print(s1 + s2, s1 * 3)
 # print('ab' + 'cd', 3 * 'ab')
 
@@ -809,12 +805,12 @@ print(f[s])
 
 # s1 = [[1,2],[3,4]]
 # s2 = [[5,6],[7,8]]
-# 
+
 # s3 = s1 + s2
 # s4 = s1 * 2
-# 
+
 # s1[0][0] = 9
-# 
+
 # print(s1, s2, s3, s4, sep = '\n')
 # print(*map(id,(*s1,*s2,*s3,*s4)), sep = '\n')
 
@@ -825,13 +821,13 @@ print(f[s])
 # a = [0] * 3
 # b = [[0]] * 3
 # c = [[0] * 3] * 3
-# 
+
 # print(a,b,c, sep = '\n')
-# 
+
 # a[0] = 2
 # b[0][0] = 3
 # c[0][0] = 4
-# 
+
 # print(a,b,c, sep = '\n')
 
 ############################################################
@@ -840,7 +836,7 @@ print(f[s])
 
 # a = [0, 1, 2, 3, 4, 5, 6]
 # b = a[1:3]
-# 
+
 # print(a[:], a[2:], a[:5], sep ='\n')
 # print(a[1:-2], a[::2], sep ='\n')
 # print(a[::-1], a[:3:-2], sep ='\n')
@@ -853,38 +849,38 @@ print(f[s])
 
 # l = [1,2]
 # print(id(l), l, sep = '\n')
-# 
+
 # l.append((-1,'lee'))
 # l += (5,'kim')
 # l.extend([7,8])
 # print(id(l), l, sep = '\n')
-# 
+
 # l[:] = [1,2,3,4]
 # print(id(l), l, sep = '\n')                
-# 
+
 # l[1:3:] = [20,30,40]
 # print(id(l), l, sep = '\n')
-# 
+
 # l[::2] = ('a','bc','def')
 # print(id(l), l, sep = '\n')
-# 
+
 # del l[1:3]
 # print(id(l), l, sep = '\n')
-# 
+
 # del l[:]
 # print(id(l), l, sep = '\n')
-# 
+
 # l.append('lee')
 # l.extend('kim')
 # print(id(l), l, sep = '\n')
-# 
+
 # l.reverse()
 # print(id(l), l, sep = '\n')
-# 
+
 # x = l.copy()
 # y = l[::-1]
 # print(x, y, sep = '\n')
-# 
+
 # l.clear()
 # print(id(l), l, sep = '\n')
 
@@ -893,14 +889,14 @@ print(f[s])
 ############################################################
 
 # import copy
-# 
+
 # l1 = [[1,2],[3,4]]
 # l2 = l1.copy()
 # l3 = copy.copy(l1)
 # l4 = copy.deepcopy(l1)
-# 
+
 # l1[0][0] = 10
-# 
+
 # print(id(l1[0]),l1,sep='\n')
 # print(id(l2[0]),l2,sep='\n')
 # print(id(l3[0]),l3,sep='\n')
@@ -961,16 +957,16 @@ print(f[s])
 # t2 = ((1,2,3),(1,3),(0,))
 # l1 = [1,4,2,3]
 # l2 = ('kim','ko','han')
-# 
+
 # print(len(t1),len(t2),len(t2[0]),len(l1),len(l2),len(l2[0]))
 # print(min(t1),max(t2),max(t2[0]),min(l1),max(l2),max(l2[0]))
-# 
+
 # print(sum(t1),sum(t1, 10),sum(t2[0]),sum(l1))
-# print(sum(t2),sum(l2))
-# 
+# # print(sum(t2),sum(l2))
+
 # s1 = sum(t2, ())
 # print(s1)
-# 
+
 # x1 = sorted(t1)
 # print(type(x1), x1)
 # print(sorted(t2, reverse = True), sorted(l2))
@@ -980,12 +976,12 @@ print(f[s])
 ############################################################
 
 # t = (1,2,3,4,5,1,2,3)
-# 
+
 # print(t.index(3))
 # print(t.index(3,2))
 # print(t.index(3,3))
 # print(t.index(3,2,4))
-# print(t.index(3,3,5))
+# # print(t.index(3,3,5))
 # print(t.index(3,3,100))
 # print(t.count(3))
 # print(t.count(9))
@@ -996,16 +992,18 @@ print(f[s])
 
 # f = ('apple', 'banana', 'mango', 'pineapple', 'orange')
 # p = (1000, 800, 2000, 5200, 400)
-# 
+
 # # 코드 작성
+# print(p[f.index(input())])
 
 ############################################################
 # [5-7] dict를 이용한 과일 가격 알려주세요
 ############################################################
 
 # d = {'apple':1000, 'banana':800, 'mango':2000, 'pineapple':5200, 'orange':400}
-# 
+
 # # 코드 작성
+# print(d[input()])
 
 ############################################################
 # [5-8] 실수 값들을 가까운 정수로 변환하여 인쇄
@@ -1022,8 +1020,10 @@ print(f[s])
 
 # v = (10, 4, 2, -10)
 # e = (2,  3, 4,  2)
-# 
+
 # # 코드 작성
+# m = map(pow,v,e)
+# print(*m)
 
 ############################################################
 # [5-10] zip 활용 RBG 이미지 묶기
@@ -1031,10 +1031,12 @@ print(f[s])
 
 # r = (52, 255, 39, 132)
 # g = (19, 63, 227, 197)
-# b = (0, 68, 255, 187)
-# 
+# b = (0, 68, 255)
+
 # # 코드 작성
-# 
+
+# img = list(zip(r,g,b))
+
 # print(img)
 
 ############################################################
@@ -1043,9 +1045,12 @@ print(f[s])
 
 # f = ('apple', 'orange', 'banana', 'mango')
 # p = (100, 80, 120, 90)
-# 
+
 # # 코드 작성
-# 
+
+# tag = dict(zip(f,p))
+# price = tag[input()]
+
 # print(tag)
 # print(price)
 
