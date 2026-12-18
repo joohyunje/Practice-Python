@@ -1073,10 +1073,32 @@
 ############################################################
 
 # f = ('apple', 'orange', 'banana', 'mango')
-# 
-# tag = # 코드 작성
-# 
+
+
+# # tag =dict(zip(range(1,len(f)+1),f)) 
+# tag = dict(enumerate(f,1))
+
 # print(tag)
+
+# ############################################################
+# # 랜덤 뽑기
+# ############################################################
+
+# import random
+
+# # 전체
+# p_n = ("고현호","김광현","김대현","남인수","남재호","박시영","송수민"
+#        ,"신동협","유경도","윤유진","이원호","이재권","이정연","이진헌"
+#        ,"전민수","전예원","조영찬","조혜원 부반장","주현제","한성현","한재원 반장")
+# p_d = dict(enumerate(p_n,1))
+# n = random.randint(1,len(p_n))
+# print("!!!! ",p_d[n],"님 당첨되셨습니다 !!!!",sep="")
+
+# # # 팀장
+# # t_n = ("고현호","유경도","주현제","조영찬","이진헌")
+# # t_d = dict(enumerate(t_n,1))
+# # m = random.randint(1,len(t_n))
+# # print("!!!! ",t_d[m],"님 당첨되셨습니다 !!!!",sep="")
 
 ############################################################
 # [5-14] 개수가 지정되지 않은 정수들의 합
@@ -1103,7 +1125,7 @@
 
 # x = map(int, [3.14, -5.25, -128])
 # y = map(abs, x)
-# 
+
 # print('[1]', *x)
 # print('[2]', *y)
 
@@ -1112,9 +1134,13 @@
 ############################################################
 
 # x = map(int, input().split())
-# 
+# y = list(x)
+
 # # 코드 작성
-# 
+
+# max_val = max(y)
+# max_pos = y.index(max_val)+1
+
 # print(max_val)
 # print(max_pos)
 
@@ -1122,43 +1148,56 @@
 # [5-18] 리스트로 n개 입력 받아서 최대값 구하기
 ############################################################
 
+# x = map(int, input().split())
+# y = list(x)
 
+# max_val = max(y)
 
+# print(max_val)
+# y.append(max_val)
+# print(y)
 
 ############################################################
 # [5-19] n명 이름 중복 제거하기
 ############################################################
 
+# s = set(map(str,input().split()))
 
-
+# print(len(s))
 
 ############################################################
 # [5-20] n개 정수 입력 받아 오름차순, 내림차순으로 정렬하기
 ############################################################
 
+# n = list(map(int,input().split()))
 
+# up = sorted(n)
 
+# down = sorted(up,reverse=True)
+
+# print(up)
+# print(down)
 
 ############################################################
 # [6-1] 함수의 정의 및 호출
 ############################################################
 
 # def func1() : print('func1')
-# 
+
 # def func2() :
 #     print('func2')
-# 
+
 # def func3() :
 #     print('func3-1')
 #     print('func3-2')
-# 
+
 # func1()
-# 
+
 # def func4() :
 #     print('func4-1')
 #     return
 #     print('func4-2')
-# 
+
 # func2()
 # func3()
 # func4()
@@ -1168,17 +1207,17 @@
 ############################################################
 
 # print('start')
-# 
+
 # def func1() :
 #     print('func1-1')
-#     return
+#     return 
 #     print('func1-2')
 #     return None
 #     print('func1-3')
-# 
+
 # func1()
 # print(func1())
-# 
+
 # print('stop')
 
 ############################################################
@@ -1187,14 +1226,14 @@
 
 # def func1(a) :
 #     print('func1', a)
-# 
+
 # def func2(a, b) :
 #     c = a + b
 #     print('func2', a, b, c)
-# 
+
 # func1(10)
 # func1('kim')
-# 
+
 # func2(30, 40)
 # func2('kim', 'lew')
 # func2([1,2,3], [4,5,6])
@@ -1207,7 +1246,7 @@
 # def func(a) :
 #     print(a)
 #     return a + 1 
-# 
+
 # func(10)
 # x = func(20)
 # print(x)
@@ -1227,11 +1266,12 @@
 ############################################################
 
 # def string_repeat(s, n) :
-# 
+
 #     # 코드 작성
-# 
+#     x = s*n
+
 #     return x
-# 
+
 # y = string_repeat('kim', 2)
 # print(y)
 # print(string_repeat('hello', 3))
@@ -1241,13 +1281,14 @@
 ############################################################
 
 # cnt = 0
-# 
+
 # def func() :
+#     cnt = 0
 #     cnt += 1
-# 
+
 # func()
 # func()
-# 
+
 # print(cnt)
 
 ############################################################
@@ -1261,7 +1302,7 @@
 #     b = 20
 #     c = 30 + d
 #     print(a, b, c)
-# 
+
 # a, c, d = 1, 3, 5
 # print(a)
 # f2()
@@ -1299,14 +1340,14 @@
 ############################################################
 
 # import pprint as pp
-# 
+
 # msg = 'happy'
-# 
+
 # def func(a, b) :
 #     c = a + b
 #     pp.pprint(locals())
 #     return c
-# 
+
 # print(dir(__builtins__))
 # pp.pprint(globals())
 # print(func(10, 20))
@@ -1331,7 +1372,7 @@
 
 # def func(a, b, c = 300, d = 400): 	    #pPK, pPK, pPKd, pPKd
 #     print('%d, %d, %d, %d' %(a, b, c, d))
-#     
+    
 # func(10, 20)                              #aP, aP, (aKd), (aKd)
 # func(10, 20, 30)                          #aP, aP, aP, (aKd)
 # func(a = 10, b = 20)                      #aK, aK, (aKd), (aKd)
@@ -1393,10 +1434,10 @@
 
 # a = 10
 # l1 = lambda : print(1)
-# l2 = 
-# l3 = 
-# l4 = 
-# 
+# l2 = lambda : print(a+1)
+# l3 = lambda x,y : print(max(x,y))
+# l4 = lambda x,y : x+y
+
 # l1()
 # l2()
 # l3(5, 10)
@@ -1408,10 +1449,10 @@
 
 # def sqr(x) :
 #     return x ** 2
-# 
+
 # y = map(sqr, [1,3,4,7])
 # print(*y)
-# 
+
 # z = map(lambda x : x ** 2, [1,3,4,7])
 # print(*z)
 
@@ -1471,12 +1512,12 @@
 # #  def comp1(x) : return x[0]
 # #  def comp2(x) : return x[1]
 # #  def comp3(x) : return x[1], x[2]
-#     
+    
 # t = (('banana', 500, 'yellow'), ('apple', 600, 'red'), ('kiwi', 500, 'brown'))
-# 
-# print( min(t, key =                              ) ) # key = comp1 기능 
-# print( min(t, key =                              ) ) # key = comp2 기능
-# print( min(t, key =                              ) ) # key = comp3 기능
+
+# print( min(t, key = lambda x:x[0] ) ) # key = comp1 기능 
+# print( min(t, key = lambda x:x[1] ) ) # key = comp2 기능
+# print( min(t, key = lambda x:x[1:3] ) ) # key = comp3 기능
 
 ############################################################
 # [7-7] sorted 함수의 정렬 기준 전달
@@ -1494,7 +1535,8 @@
 ############################################################
 # [7-8] 입력된 모든 실수 값들을 정수화(round)후 제곱하기
 ############################################################
-
+m=map(lambda x : round(float(x))**2,input().split())
+print(*m)
 
 
 
