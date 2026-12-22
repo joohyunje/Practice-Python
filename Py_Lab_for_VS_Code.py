@@ -1931,7 +1931,7 @@
 	
 # for i in range(10) :
 #     print(i)
-# 
+
 # print('end')
 
 # t = ("kim", "lee", "park", "lew")
@@ -1939,7 +1939,7 @@
 # for x in t : print(x)
 
 # l = [(1,2), (3,4), (5,6), (7,8)]
-# 
+
 # for x in l :
 #     print(x)
 
@@ -1968,7 +1968,13 @@
 
 # def my_sum(y) :
 #     #코드 작성
-# 
+#     ans = 0
+#     for i in y:
+#         ans +=i
+
+#     return ans
+
+
 # x = map(int, input().split())
 # print(my_sum(x))
 
@@ -1977,8 +1983,24 @@
 ############################################################
 
 # t = ('kim','lee','park','kim','song','lee')
-# 
+
 # # 코드 작성
+# s = input()
+
+# for i,x in enumerate(t):
+#     if x == s:
+#         print(i)
+
+# import operator
+
+# t = ('kim','lee','park','kim','song','lee')
+
+# # 코드 작성
+# s = input()
+
+# for i,x in enumerate(t):
+#     if operator.eq(x,s):
+#         print(i)
 	
 ############################################################
 # [9-13-1] 귤 판매 시즌2 : comprehensions
@@ -1998,9 +2020,13 @@
 # n = int(input())
 # x = map(int, input().split())
 # box = []
-# 
+
 # # 코드 작성
-# 
+# for a in x:
+#     if a>=10:
+#         box.append(a)
+
+
 # print(len(box))
 # print(*box) 
 
@@ -2018,39 +2044,74 @@
 ############################################################
 
 #코드 작성
-
+# for i in range(5) :
+#     for j in range(i+1) :
+#         print('*', end = '')
+#     print()
 ############################################################
 # [9-15-2] 별 찍기 2
 ############################################################
 
 #코드 작성
-
+# for i in range(5) :
+#     for j in range(5-i) :
+#         print('*', end = '')
+#     print()
 ############################################################
 # [9-15-3] 별 찍기 3
 ############################################################
 
 #코드 작성
+# for i in range(5) :
+#     for j in range(4-i) :
+#         print(' ', end = '')
+#     for k in range(i+1):
+#         print('*', end = '')
+#     print()
 
 ############################################################
 # [9-15-4] 별 찍기 4
 ############################################################
 
 #코드 작성
+# for i in range(5) :
+#     for j in range(i) :
+#         print(' ', end = '')
+#     for k in range(5-i):
+#         print('*', end = '')
+#     print()
+
 
 ############################################################
 # [9-15-5] 별 찍기 5
 ############################################################
 
 #코드 작성
+# for i in range(5) :
+#     for j in range(4-i) :
+#         print(' ', end = '')
+#     for k in range(i+1):
+#         print('*', end = '')
+#     for k in range(i):
+#         print('*', end = '')
+#     print()
+
+# for i in range(5) :
+#     for j in range(4-i) :
+#         print(' ', end = '')
+#     for k in range((i+1)*2-1):
+#         print('*', end = '')
+#     print()
+
 
 ############################################################
 # [9-16-1] 이차원 튜플의 아이템 인쇄 1
 ############################################################
 
 # # 인덱스 번호를 이용하는 방식
-# 
+
 # t = ((1,2,3),(4,5),(6,7,8,9))
-# 
+
 # for i in range(len(t)) :
 #     for j in range(len(t[i])) :
 #         print(t[i][j], end = ' ')
@@ -2072,8 +2133,10 @@
 ############################################################
 		
 # t = ((1,2,3,4),(5,6,7,8),(9,10,11,12))
-# 
-# # 코드 작성
+
+# for i in range(len(t[0])) :
+#     for j in range(len(t)) :
+#         print(t[j][i], end = ' ')
 
 ############################################################
 # [9-18] break, continue의 동작
@@ -2091,9 +2154,19 @@
 
 # m, n = map(int, input().split())
 # l = []
-# 
+
 # # 코드 작성
 
+# if m>n or n<0 or m<0 :
+#     print("Error")
+# else :
+#     for i in range(m,n+1) :
+#         if not i%3 and not i%5 :
+#             l.append(i)
+#         if len(l)==10:
+#             break
+#     print(len(l))
+#     print(*l)
 
 ############################################################
 # [9-20] 알밤을 분류하여 담는 바구니
@@ -2101,10 +2174,23 @@
 
 # l1 = []
 # l2 = []
-# 
+
 # m, n = map(int, input().split())
-# 
+
 # # 코드 작성
+# if m>n or n<0 or m<0 :
+#     print("Error")
+# else :
+#     for i in range(m,n+1) :
+#         if not i%3 :
+#             l1.append(i)
+#         elif not i%5 :
+#             l2.append(i)
+#     print(len(l1))
+#     print(*l1)
+#     print(len(l2))
+#     print(*l2)
+
 
 		
 ############################################################
@@ -2116,8 +2202,8 @@
 #         if not n%i:
 #             print('no prime', n)
 #             break
-#     else : print('prime', n)    
-# 
+#     else : print('prime', n)  #for 문이 어디까지 실행을 하는지 확인 하기 위해서 else 이용
+
 # prime(2)
 # prime(7)
 # prime(15)	
@@ -2128,7 +2214,7 @@
 
 # i = 2000
 # print('[1]', i)
-# 
+
 # for i in [1,2]:
 #     print('  [2]', i)
 #     i = 200
@@ -2141,7 +2227,7 @@
 
 # i = 200
 # print('[1]', i)
-# 
+
 # for i in [1,2,3]:
 #     i += 20
 #     print('  [2]', i)
@@ -2178,7 +2264,7 @@
 ############################################################
 
 # i = 0
-# 
+
 # while True :
 #     print(i)
 #     i += 1
@@ -2189,8 +2275,13 @@
 ############################################################
 
 # 코드 작성
-
-
+# while True:
+#     a = input()
+#     if a == "X":
+#         print("EXIT")
+#         break
+#     else :
+#         print("ERROR")
 
 ############################################################
 # [10-1] list Method 이해
@@ -2198,21 +2289,21 @@
 
 # l = [1]
 # print(l)
-# 
+
 # l.append(4)
 # l.insert(1, 5)
 # l.append((3, 'KIM'))
 # l.extend((6, 'LEW'))
 # print(l)
-# 
+
 # l.remove(1)
 # print(l)
-# 
+
 # x = l.pop()
 # y = l.pop(2)
 # print(x, y)
 # print(l)
-# 
+
 # l= [1,8,10,4,5]
 # print(l)
 # l.reverse()
@@ -2227,12 +2318,21 @@
 ############################################################
   
 # a = [1,4,7,10]
-# 
+
 # while True:
 #     m = int(input())
-# 
+
+#     if m==0:
+#         break
+
 #     # 코드 작성
-#         
+#     for i,x in enumerate(a):
+#         if x>m:
+#             a.insert(i,m)
+#             break
+#     else :
+#         a.insert(len(a),m)        
+        
 #     print(a)
 
 ############################################################
@@ -2256,9 +2356,10 @@
 
 # x = ('kim', 'lee', 'park', 'song', 'moon', 'lew')
 # y = ('min', 'park', 'kong', 'mo', 'lew')
-# 
+
 # # 코드 작성
-# 
+# num = len(set(x) & set(y))
+
 # print( num )
 
 ############################################################
@@ -2266,12 +2367,18 @@
 ############################################################
 
 # K = int(input())
-# 
+
 # for x in range(K):
 #     N, M = (int(y) for y in input().split())
 #     r = [int(y) for y in input().split()]
-#      
+     
 #     # 코드 작성
+#     s = set(range(1,N+1))-set(r)
+#     print(s)
+#     l = list(s)
+#     l.sort()
+#     print(*l)
+
    
 ############################################################
 # [10-15] 문자별 횟수 세기
@@ -2298,14 +2405,14 @@
 #     a = 200
 # except NameError :
 #    print('NameError 1')
-# 
+
 # try :
 #     a = b
 # except NameError :
 #     print('NameError 2')
 #     b = 50
 #     a = b
-# 
+
 # print(a, b)
 
 ############################################################
@@ -2328,7 +2435,7 @@
 #     print('Error')
 #     b = 50
 #     a = b
-# 
+
 # print(a, b)
 
 ############################################################
@@ -2381,7 +2488,7 @@
 
 # n = int(input())
 # t = (1, 'kim', 2)
-# 
+
 # try :
 #     if n == 2 :
 #         a = b
