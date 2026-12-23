@@ -2542,10 +2542,10 @@
 
 # def add(a, b):
 #     return 'add?'
-# 
+
 # import my_module as mm
 # from my_module import add
-# 
+
 # print(add(3,4))
 # print(mm.add(3,4), mm.sub(3,4))
 
@@ -2611,14 +2611,14 @@
 
 # def mart_calc(n, x) :
 #     s[n] += x
-# 
+
 # s = [0] * 5
-# 
+
 # mart_calc(0, 10)
 # mart_calc(1, 100)
 # mart_calc(0, 30)
 # mart_calc(1, 300)
-# 
+
 # print(s[0], s[1])
 
 ############################################################
@@ -2627,18 +2627,18 @@
 
 # class Mart_Calc :
 #     s = 0
-# 
+
 #     def add(self, x) :
 #         self.s += x
-# 
+
 # usr1 = Mart_Calc()
-# 
+
 # print(type(Mart_Calc))
 # print(type(usr1))
-# 
+
 # Mart_Calc.add(usr1, 50)
 # usr1.add(10)
-# 
+
 # print(usr1.s)
 # print(Mart_Calc.s)
 
@@ -2866,26 +2866,26 @@
 # class CLS :
 #     def __init__(self, x) :
 #         self.s = x
-# 
+
 #     def __add__(self, x) :
 #         return self.s + x
-#      
+     
 #     def __gt__(self, x) :
 #         return self.s > x.s
-# 
+
 #     def __abs__(self) :
 #         return -self.s
-# 
+
 # usr1 = CLS(10)
 # usr2 = CLS(-100)
-# 
+
 # print(CLS.__add__(usr1, 30))
 # print(usr1.__add__(30))
 # print(usr1 + 30)
-# 
+
 # print(usr1.__gt__(usr2))
 # print(usr1 > usr2)
-# 
+
 # print(usr2.__abs__())
 # print(abs(usr2))
 
